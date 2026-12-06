@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily technology briefing — December 6, 2026</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #16202a;
+      --muted: #556372;
+      --border: #d9e1ea;
+      --ok: #0f766e;
+      --warn: #b45309;
+      --bad: #b42318;
+      --accent: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    main, footer { max-width: 800px; margin: 0 auto; }
+    .card {
+      margin-bottom: 14px;
+      padding: 18px 50px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .card > * { max-width: 700px; }
+    h1, h2, h3 { margin: 0 0 10px; line-height: 1.3; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 18px; }
+    h3 { font-size: 15px; }
+    p { margin: 8px 0; }
+    ul, ol { margin: 8px 0 8px 22px; padding: 0; }
+    li { margin: 4px 0; }
+    a { color: var(--accent); text-underline-offset: 2px; }
+    time, .muted { color: var(--muted); }
+    time { font-size: 13px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag {
+      padding: 3px 10px;
+      border: 1px solid #cbdcf4;
+      border-radius: 999px;
+      background: #edf4ff;
+      color: #183e83;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .label { color: var(--accent); font-weight: 700; }
+    .reflection { color: var(--muted); }
+    .reflection strong { color: var(--text); }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 8px; text-align: left; vertical-align: top; border: 1px solid var(--border); }
+    th { background: #f3f6fa; }
+    code { padding: 1px 4px; border: 1px solid var(--border); border-radius: 6px; background: #f3f6fa; font-size: .9em; }
+    pre { overflow: auto; padding: 12px; border-radius: 6px; background: #0b1020; color: #dbe7ff; }
+    pre code { padding: 0; border: 0; background: transparent; color: inherit; }
+    footer { padding: 4px 0 12px; color: var(--muted); font-size: 12px; text-align: center; }
+    footer p { margin: 4px 0; }
+    footer a { display: inline-flex; color: var(--muted); }
+    footer svg { width: 17px; height: 17px; fill: currentColor; }
+    @media (max-width: 600px) {
+      body { padding: 16px; }
+      .card { padding: 18px 20px; }
+    }
+  </style>
+</head>
+<body><nav data-know-today-archive style="max-width:800px;margin:16px auto 0;padding:0 24px;font:14px/1.4 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><a href="index.html" style="color:#1d4ed8;text-underline-offset:3px">← All briefings</a></nav>
+  <main>
+    <header class="card">
+      <h1>Know Today</h1>
+      <time datetime="2026-12-06">December 6, 2026</time>
+    </header>
+
+    <section class="card" aria-label="Topics">
+      <div class="tags">
+        <span class="tag">AI agents</span>
+        <span class="tag">Developer workflows</span>
+        <span class="tag">Agent permissions</span>
+        <span class="tag">Software verification</span>
+        <span class="tag">Cryptographic research</span>
+        <span class="tag">Post-quantum security</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>👀 Keep an eye on</h2>
+      <ul>
+        <li>Anthropic reports that internal Claude research models found a theoretical quantum attack approach against structured lattice cryptography; <a href="https://blog.cryptographyengineering.com/2026/07/29/some-notes-about-anthropics-new-results/">cryptographers’ analysis</a> says the approach is impractical for current systems.</li>
+        <li>The <a href="https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/">NSA has urged faster post-quantum migration</a> for national security systems, while a joint statement says recent AI advances pose no immediate widespread threat to cryptography in use.</li>
+        <li><a href="https://code.claude.com/docs/en/agents">Claude Code subagents</a> allow a coordinating session to delegate work and receive results, making parallel development workflows more practical.</li>
+        <li>The reported <a href="https://flaviocopes.com/claude-code-prompt-audit/">Claude Code prompt audit</a> checks agent instructions for stale or conflicting guidance; verify availability in your installed version.</li>
+        <li><a href="https://www.anthropic.com/news/introducing-claude-tag">Claude Tag</a> brings agent requests into Slack, offering teams a shared entry point for development work.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>💭 Opinions worth testing</h2>
+      <ul>
+        <li><span class="label">Opinion:</span> Agent instructions work better when they focus on context the agent cannot readily discover, instead of repeating emphatic rules.</li>
+        <li><span class="label">Opinion:</span> Tool-level restrictions are a stronger boundary for consequential actions than instructions alone.</li>
+        <li><span class="label">Opinion:</span> Repeated approvals for routine actions can be a sign that a workflow’s permissions need tuning.</li>
+        <li><span class="label">Opinion:</span> Tests and linters should lead a verification funnel, before more subjective review.</li>
+        <li><span class="label">Opinion:</span> A fresh agent session with task-specific examples can make AI review more useful.</li>
+        <li><span class="label">Opinion:</span> A coordinating agent can reduce the effort of routing work among specialized sessions.</li>
+        <li><span class="label">Opinion:</span> Team members should be able to initiate agent workflows directly instead of relying on a dedicated operator.</li>
+        <li><span class="label">Opinion:</span> Data that must remain confidential for years deserves earlier attention in cryptographic migration plans.</li>
+      </ul>
+      <p class="reflection"><strong>Reflection:</strong> Trim duplicated instructions. Enforce consequential boundaries in tools. Measure repeated approvals. Compare layered reviews against known defects. Inventory long-lived sensitive data.</p>
+    </section>
+
+    <section class="card">
+      <h2>🔮 Predictions to track</h2>
+      <ul>
+        <li><span class="label">Prediction:</span> AI-assisted mathematical research will accelerate improvements in cryptographic attacks over time.</li>
+      </ul>
+      <p class="reflection"><strong>Reflection:</strong> Track independent cryptanalysis. Revisit migration timelines as evidence changes. Record which datasets require long-term confidentiality.</p>
+    </section>
+
+    <section class="card">
+      <h2>🚀 Build something ambitious</h2>
+      <h3>A request-to-release engineering system</h3>
+      <p>Give a product team a shared way to turn customer and internal requests into shipped improvements, with progress and outcomes visible to everyone.</p>
+      <p>A coordinating agent could gather context from a request channel, issue tracker and repository; delegate planning and implementation to specialized sessions; run tests and a separate review; deploy changes within defined authority; and report results back to the requester. Feed production signals and customer feedback into future prioritization.</p>
+      <p>Connect an agent runtime, coding agents, repository and CI tools, deployment infrastructure, observability and team messaging. Permit routine changes within explicit service and policy boundaries; escalate security-sensitive changes, failed checks and uncertain requirements. Evaluate the system against defect rates, lead time and post-release outcomes.</p>
+      <p><strong>First milestone:</strong> Complete one request through implementation, automated checks, deployment and a measurable outcome report, with the authority and escalation rules recorded.</p>
+    </section>
+
+    <section class="card">
+      <h2>⚡ Fast builds to try</h2>
+      <ul>
+        <li><strong>Instruction comparison:</strong> Ask an AI tool to compare a verbose project instruction with a concise version on the same sample task; get a side-by-side view of output and tool use.</li>
+        <li><strong>Crypto inventory worksheet:</strong> Ask an AI tool to draft fields for data owner, retention period and encryption dependency; get a practical starting point for a migration inventory.</li>
+        <li><strong>Visual acceptance checklist:</strong> Give an AI tool a feature description and ask for observable interface checks; get a short checklist a requester can use when inspecting a change.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>⚠️ Caveats</h2>
+      <p>The cryptographic result is theoretical, and the pace of future AI-assisted attacks remains uncertain. Reported gains from agent instruction audits and verification practices are anecdotal; test them against your own work. Product availability and permission behavior can vary by version and configuration.</p>
+    </section>
+
+    <section class="card">
+      <h2>🧠 The author's perspective</h2>
+      <p>The author believes that software development and company operations are becoming increasingly autonomous, with people supplying agents with capable runtimes, tools, durable instructions and appropriate authority. Today’s signals align with that view: coordinated coding sessions offer a way to divide work, team messaging can bring requests directly into agent workflows, and layered checks provide feedback for systems that act across an entire delivery cycle. The emphasis on enforced boundaries and useful instructions also fits the author’s vision of agents operating with guardrails and seeking human help when needed.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>None of this content is sponsored.</p>
+    <a href="https://github.com/coodeex/know-today" aria-label="Project on GitHub">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.22.82 1.22.82.71 1.22 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.85c.68 0 1.36.09 2 .27 1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.21c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>
+    </a>
+  </footer>
+</body>
+</html>
