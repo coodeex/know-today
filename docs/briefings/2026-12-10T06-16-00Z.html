@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Know Today — December 10, 2026</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #16202a;
+      --muted: #556372;
+      --border: #d9e1ea;
+      --ok: #0f766e;
+      --warn: #b45309;
+      --bad: #b42318;
+      --accent: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .page { max-width: 800px; margin: 0 auto; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 50px;
+      margin-bottom: 14px;
+    }
+    .card > * { max-width: 700px; }
+    header { border-top: 3px solid var(--accent); }
+    h1, h2, h3 { margin: 0 0 10px; line-height: 1.3; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 18px; }
+    h3 { font-size: 15px; margin-top: 16px; }
+    time, .muted { color: var(--muted); }
+    time { font-size: 13px; }
+    p { margin: 8px 0; }
+    ul { margin: 8px 0 8px 22px; padding: 0; }
+    li { margin: 4px 0; }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag {
+      padding: 3px 10px;
+      border: 1px solid #c9d8f1;
+      border-radius: 999px;
+      background: #edf4ff;
+      color: #173e87;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .label { color: var(--muted); font-weight: 700; }
+    .reflection { border-top: 1px solid var(--border); padding-top: 10px; }
+    .milestone { color: var(--ok); font-weight: 700; }
+    .caution { color: var(--warn); font-weight: 700; }
+    .risk { color: var(--bad); font-weight: 700; }
+    code { background: #f1f3f6; border: 1px solid var(--border); border-radius: 6px; padding: 1px 4px; }
+    pre { overflow: auto; background: #0b1020; color: #dbe7ff; padding: 12px; border-radius: 6px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 8px; text-align: left; vertical-align: top; border: 1px solid var(--border); }
+    th { background: #f3f6fa; }
+    footer { color: var(--muted); font-size: 12px; text-align: center; padding: 6px 0 12px; }
+    footer p { margin: 0 0 5px; }
+    .github { display: inline-flex; color: var(--muted); }
+    .github svg { width: 18px; height: 18px; fill: currentColor; }
+    @media (max-width: 600px) {
+      body { padding: 16px; }
+      .card { padding: 18px 20px; }
+    }
+  </style>
+</head>
+<body><nav data-know-today-archive style="max-width:800px;margin:16px auto 0;padding:0 24px;font:14px/1.4 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><a href="index.html" style="color:#1d4ed8;text-underline-offset:3px">← All briefings</a></nav>
+  <div class="page">
+    <header class="card">
+      <h1>Know Today</h1>
+      <time datetime="2026-12-10">December 10, 2026</time>
+    </header>
+
+    <section class="card" aria-label="Topics">
+      <div class="tags">
+        <span class="tag">AI agents</span>
+        <span class="tag">MCP</span>
+        <span class="tag">Agent tools</span>
+        <span class="tag">Context efficiency</span>
+        <span class="tag">File transfers</span>
+        <span class="tag">Developer platforms</span>
+        <span class="tag">Voice and video AI</span>
+      </div>
+    </section>
+
+    <main>
+      <section class="card">
+        <h2>👀 Keep an eye on</h2>
+        <ul>
+          <li><a href="https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page">Claude plugins</a> package connectors with skills, pairing external access with reusable instructions.</li>
+          <li><a href="https://blog.cloudflare.com/code-mode-mcp/">Cloudflare’s Code Mode</a> uses search and execution tools to give agents access to a large API without listing every endpoint as a separate tool.</li>
+          <li>An <a href="https://blog.modelcontextprotocol.io/posts/exploring-file-uploads-and-downloads-in-mcp/">MCP file-transfer proposal</a> would move file bytes outside model context while passing lightweight metadata through tools; it is still in development.</li>
+          <li><a href="https://www.nuancelabs.ai/research/meet-emma-the-first-nuplex-persona">Nuance Labs’ Emma</a> demonstrates a full-duplex audiovisual persona designed to react while a person is speaking.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>💭 Opinions worth testing</h2>
+        <ul>
+          <li><span class="label">Opinion:</span> A smaller set of high-value tools can outperform a broad catalog when choices overlap.</li>
+          <li><span class="label">Opinion:</span> Naming the intended connector in a recurring workflow can make tool selection more consistent.</li>
+          <li><span class="label">Opinion:</span> Tools organized around complete jobs are easier for agents to use than a separate tool for every API endpoint.</li>
+          <li><span class="label">Opinion:</span> Selective results and actionable errors are more useful to an agent than large, indiscriminate responses.</li>
+          <li><span class="label">Opinion:</span> Direct programmatic file transfer is a useful alternative when an agent does not need to interpret the contents.</li>
+          <li><span class="label">Opinion:</span> Integration maintenance can be worth paying for as connected platforms change.</li>
+          <li><span class="label">Opinion:</span> A plugin should be judged on the agent’s tool selection and arguments, not just on whether its API calls work.</li>
+          <li><span class="label">Opinion:</span> Conversational timing deserves independent evaluation alongside an avatar’s apparent naturalness.</li>
+        </ul>
+        <p class="reflection"><strong>Reflection:</strong> Compare tool selection with different catalog sizes. Specify connectors in recurring instructions. Test plugins with representative agent tasks. Measure interruption handling under consistent conditions.</p>
+      </section>
+
+      <section class="card">
+        <h2>🔮 Predictions to track</h2>
+        <ul>
+          <li><span class="label">Prediction:</span> Tool-selection errors will become more common as connector catalogs grow.</li>
+          <li><span class="label">Prediction:</span> More teams will distribute custom plugins for internal processes and customer integrations.</li>
+        </ul>
+        <p class="reflection"><strong>Reflection:</strong> Track selection errors as tools are added. Record demand for reusable internal integrations. Review plugin maintenance costs.</p>
+      </section>
+
+      <section class="card">
+        <h2>🚀 Build something ambitious</h2>
+        <h3>Customer operations that close the loop</h3>
+        <p>Build an operating system that turns incoming customer requests into completed changes and learns which interventions improve retention. Agents could classify requests, retrieve account context, prepare and apply permitted configuration changes, coordinate required file transfers, notify customers, and measure the outcome against support and product signals.</p>
+        <p>Connect a customer system, communications, product APIs and analytics through job-oriented tools and reusable skills; move bulk files through direct service APIs where supported. Give agents authority over defined account changes, evaluate completion and customer outcomes, and escalate unclear authorization, sensitive actions or repeated failures to a person. <span class="risk">Material risk:</span> incorrect account changes need explicit authority boundaries.</p>
+        <p><span class="milestone">First milestone:</span> Complete a real customer request from intake through a permitted product change and follow-up, with an outcome recorded for evaluation.</p>
+
+        <h3>Conversational product-research system</h3>
+        <p>Build a service that interviews users by voice and video, turns sessions into evidence-backed product themes, recruits follow-up participants and tracks whether shipped changes address their needs. Connect a full-duplex interface, scheduling, consent-aware session capture, analysis and a product tracker; compare findings with later customer feedback to improve the interview program.</p>
+        <p>Give the system authority to schedule within defined rules and organize findings; escalate consent questions, sensitive disclosures and ambiguous research conclusions. <span class="milestone">First milestone:</span> Run a consented interview, produce a traceable finding and schedule a relevant follow-up.</p>
+      </section>
+
+      <section class="card">
+        <h2>⚡ Fast builds to try</h2>
+        <ul>
+          <li><strong>Tool-choice scorecard:</strong> Run the same five requests with different connector sets and record selections; get a quick view of ambiguity and errors.</li>
+          <li><strong>Compact error contract:</strong> Rewrite one tool’s failure response with a cause and next step; give an agent a failing request to see whether it can recover.</li>
+          <li><strong>Avatar timing checklist:</strong> Try a live conversational avatar with interruptions and pauses; capture a repeatable baseline for comparison.</li>
+          <li><strong>Transfer-path map:</strong> Trace one existing file movement between services; identify where file contents unnecessarily enter model context.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>⚠️ Caveats</h2>
+        <p><span class="caution">Vendor evidence:</span> Nuance Labs’ conversational timing figures come from its own evaluation, and the interaction-quality assessment is anecdotal. The MCP file-transfer design is a proposal, so support and transfer semantics need checking before implementation. Reported Claude connector-loading behavior lacks direct public confirmation.</p>
+      </section>
+
+      <section class="card">
+        <h2>🧠 The author's perspective</h2>
+        <p>The author believes that software development and company operations are moving toward increasingly autonomous systems built on capable runtimes, durable instructions, integrations and appropriate authority. Today’s evidence aligns with that view: packaged skills offer a way to carry reusable operating instructions alongside tools, while compact API interfaces and proposed out-of-context file transfers point toward agents coordinating broader workflows without filling their context with every implementation detail. A responsive audiovisual interface also fits a model in which agents can interact with people when real-world input is needed. Together, these developments support the author’s vision of systems that act, evaluate outcomes and request human help when appropriate.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>None of this content is sponsored.</p>
+      <a class="github" href="https://github.com/coodeex/know-today" aria-label="Project on GitHub">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38l-.01-1.49c-2.23.48-2.69-.94-2.69-.94-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.22.82 1.22.82.71 1.22 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48l-.01 2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+      </a>
+    </footer>
+  </div>
+</body>
+</html>
