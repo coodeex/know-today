@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily technology briefing — December 12, 2026</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #16202a;
+      --muted: #556372;
+      --border: #d9e1ea;
+      --ok: #0f766e;
+      --warn: #b45309;
+      --bad: #b42318;
+      --accent: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .wrap { max-width: 800px; margin: 0 auto; }
+    .card {
+      margin: 0 0 14px;
+      padding: 18px 50px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .card > * { max-width: 700px; }
+    h1, h2, h3 { margin: 0 0 10px; line-height: 1.3; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 18px; }
+    h3 { font-size: 15px; }
+    p { margin: 8px 0; }
+    ul { margin: 8px 0 8px 22px; padding: 0; }
+    li { margin: 4px 0; }
+    a { color: var(--accent); text-underline-offset: 2px; }
+    time, .muted { color: var(--muted); font-size: 13px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag {
+      padding: 3px 10px;
+      border: 1px solid #cbdaf5;
+      border-radius: 999px;
+      background: #edf3ff;
+      color: #183b82;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .reflection { color: var(--muted); border-top: 1px solid var(--border); padding-top: 10px; }
+    .caution { border-left: 3px solid var(--warn); padding-left: 12px; }
+    footer { padding: 4px 0 12px; text-align: center; color: var(--muted); font-size: 12px; }
+    footer p { margin: 4px 0; }
+    .github { display: inline-flex; color: var(--muted); padding: 4px; }
+    .github svg { width: 17px; height: 17px; fill: currentColor; }
+    @media (max-width: 600px) {
+      body { padding: 14px; }
+      .card { padding: 18px 20px; }
+    }
+  </style>
+</head>
+<body><nav data-know-today-archive style="max-width:800px;margin:16px auto 0;padding:0 24px;font:14px/1.4 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><a href="index.html" style="color:#1d4ed8;text-underline-offset:3px">← All briefings</a></nav>
+  <div class="wrap">
+    <header class="card">
+      <h1>Know Today</h1>
+      <time datetime="2026-12-12">December 12, 2026</time>
+    </header>
+
+    <section class="card" aria-label="Topics">
+      <div class="tags">
+        <span class="tag">AI agents</span>
+        <span class="tag">Coding agents</span>
+        <span class="tag">Agent skills</span>
+        <span class="tag">Team knowledge</span>
+        <span class="tag">Simulation</span>
+        <span class="tag">Agent evaluation</span>
+        <span class="tag">Workflow orchestration</span>
+      </div>
+    </section>
+
+    <main>
+      <section class="card">
+        <h2>👀 Keep an eye on</h2>
+        <ul>
+          <li>OpenAI reports that GPT-6.3 Astra and <a href="https://developers.openai.com/api/docs/guides/persistent-reasoning">persistent reasoning</a> support extended work on complex goals, with availability and limits depending on the product.</li>
+          <li>Anthropic’s <a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview">Agent Skills</a> package instructions and reference material for reuse across workflows.</li>
+          <li>A cross-project agent can combine goals, conversations and work sessions to surface overlooked priorities and prepare plans, although reported use is still early.</li>
+          <li>Paired simulations using identical inputs can expose both gains and regressions when comparing design changes.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>💭 Opinions worth testing</h2>
+        <ul>
+          <li><strong>Opinion:</strong> A focused source collection can produce better answers than a large, undifferentiated context.</li>
+          <li><strong>Opinion:</strong> Source-specific advice is more useful when its supporting quotations are easy to inspect.</li>
+          <li><strong>Opinion:</strong> A knowledge assistant is more useful inside an existing team tool than on a separate site.</li>
+          <li><strong>Opinion:</strong> Logging questions and answers is essential for auditing an assistant’s behavior.</li>
+          <li><strong>Opinion:</strong> A cross-project review layer can reveal work that individual project views miss.</li>
+          <li><strong>Opinion:</strong> Agent setups should stay simple enough to discard when they stop helping.</li>
+        </ul>
+        <p class="reflection"><strong>Reflection:</strong> Compare focused and broad context on real questions. Check quotations against their sources. Inspect assistant logs for unsupported answers. Review priorities across projects.</p>
+      </section>
+
+      <section class="card">
+        <h2>🔮 Predictions to track</h2>
+        <ul>
+          <li><strong>Prediction:</strong> In 2027, tailoring models to specific problems will matter more than access to the best model; this forecast has no comparative evidence yet.</li>
+        </ul>
+        <p class="reflection"><strong>Reflection:</strong> Track task outcomes by model and workflow. Measure the effect of context, tools and evaluation on quality. Revisit the comparison as models change.</p>
+      </section>
+
+      <section class="card">
+        <h2>🚀 Build something ambitious</h2>
+        <h3>An operating system for cross-project execution</h3>
+        <p><strong>Outcome:</strong> Turn scattered company knowledge and goals into coordinated work that moves measurable priorities forward.</p>
+        <p><strong>Workflow:</strong> Ingest permitted project records and team conversations; retrieve evidence with reusable skills; rank opportunities against goals; turn selected plans into delegated coding and operational work; run checks; then record results and update the next cycle. Deliver questions and decisions in the team’s existing workspace.</p>
+        <p><strong>Autonomy:</strong> Give agents authority within explicit spending, access and deployment limits; evaluate output against source citations, task checks and business outcomes; escalate missing evidence or actions outside those limits. Enforce access boundaries in the integrations themselves.</p>
+        <p><strong>First milestone:</strong> Produce an evidence-linked weekly portfolio plan, execute eligible work through connected tools, and compare completed outcomes with the priorities that generated them.</p>
+      </section>
+
+      <section class="card">
+        <h2>⚡ Fast builds to try</h2>
+        <ul>
+          <li><strong>Simulation comparison:</strong> Run the same random seeds against two game configurations; get a count of wins gained and lost.</li>
+          <li><strong>Book quotation finder:</strong> Give an AI assistant one permitted text and ask for passages supporting a specific argument; get a short, checkable reading list.</li>
+          <li><strong>Snapshot freshness check:</strong> Compare a knowledge export’s timestamp with its source documents; get a list of material that may need refreshing.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>⚠️ Caveats</h2>
+        <p class="caution">The coordination workflow and its benefits are based on early, anecdotal experience. Test citation accuracy, abstention, access enforcement and data freshness in the actual system. Extended agent runtime does not by itself establish reliability, cost or supervision requirements.</p>
+      </section>
+
+      <section class="card">
+        <h2>🧠 The author's perspective</h2>
+        <p>The author believes that software development and company operations are moving toward autonomous systems built on capable runtimes, durable instructions, integrations, data and appropriate authority. In this editorial reading, reusable skills align with encoding expertise for agents, while cross-project review aligns with coordinating work against company goals. Extended agent execution and simulation-based evaluation fit the idea of harnesses that plan, implement, test and learn from outcomes. Evidence-linked knowledge and recorded results also support the author’s vision of agents retaining useful decision data and asking people for help when real-world judgment or interaction is needed.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>None of this content is sponsored.</p>
+      <a class="github" href="https://github.com/coodeex/know-today" aria-label="Project on GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.09c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 .1.72 1.62 3.28 1.15.1-.73.39-1.23.71-1.51-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.15a10.8 10.8 0 0 1 5.64 0c2.15-1.45 3.09-1.15 3.09-1.15.62 1.55.23 2.7.11 2.98a4.34 4.34 0 0 1 1.16 3.02c0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/></svg>
+      </a>
+    </footer>
+  </div>
+</body>
+</html>
