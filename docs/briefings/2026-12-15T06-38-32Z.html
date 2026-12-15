@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Know Today — December 15, 2026</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #16202a;
+      --muted: #556372;
+      --border: #d9e1ea;
+      --ok: #0f766e;
+      --warn: #b45309;
+      --bad: #b42318;
+      --accent: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .wrap { max-width: 800px; margin: 0 auto; }
+    .card {
+      margin-bottom: 14px;
+      padding: 18px 50px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    h1, h2, h3, p, ul, ol, table, pre, blockquote { max-width: 700px; }
+    h1, h2, h3 { margin: 0 0 10px; line-height: 1.3; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 18px; }
+    h3 { font-size: 15px; }
+    p { margin: 8px 0; }
+    ul, ol { margin: 8px 0 8px 22px; padding: 0; }
+    li { margin: 4px 0; }
+    a { color: var(--accent); }
+    time, .muted { color: var(--muted); }
+    time { display: block; font-size: 13px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag {
+      padding: 3px 10px;
+      border: 1px solid #c9d9f5;
+      border-radius: 999px;
+      background: #edf3ff;
+      color: #183f91;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .label { color: var(--accent); font-weight: 700; }
+    .reflection { border-top: 1px solid var(--border); padding-top: 10px; }
+    .opportunity + .opportunity { margin-top: 16px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 8px; text-align: left; vertical-align: top; border: 1px solid var(--border); }
+    th { background: #f3f6fa; }
+    code { padding: 2px 4px; background: #f3f6fa; border: 1px solid var(--border); border-radius: 6px; }
+    pre { overflow: auto; padding: 12px; background: #0b1020; color: #dbe7ff; border-radius: 6px; }
+    pre code { padding: 0; background: none; border: 0; color: inherit; }
+    footer { padding: 4px 0 0; color: var(--muted); font-size: 12px; text-align: center; }
+    footer a { display: inline-block; margin-top: 6px; color: var(--muted); }
+    footer svg { display: block; width: 18px; height: 18px; fill: currentColor; }
+    @media (max-width: 600px) {
+      body { padding: 16px; }
+      .card { padding: 18px 20px; }
+    }
+  </style>
+</head>
+<body><nav data-know-today-archive style="max-width:800px;margin:16px auto 0;padding:0 24px;font:14px/1.4 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><a href="index.html" style="color:#1d4ed8;text-underline-offset:3px">← All briefings</a></nav>
+  <div class="wrap">
+    <header class="card">
+      <h1>Know Today</h1>
+      <time datetime="2026-12-15">December 15, 2026</time>
+    </header>
+
+    <nav class="card" aria-label="Topics">
+      <div class="tags">
+        <span class="tag">Coding agents</span>
+        <span class="tag">Persistent execution</span>
+        <span class="tag">AI game development</span>
+        <span class="tag">Simulation testing</span>
+        <span class="tag">Model evaluation</span>
+        <span class="tag">Media workflows</span>
+      </div>
+    </nav>
+
+    <main>
+      <section class="card">
+        <h2>👀 Keep an eye on</h2>
+        <ul>
+          <li>OpenAI’s GPT-6.3 Astra is reported to be rolling out with a persistent mode for extended test-and-revise work in Codex.</li>
+          <li>Reported API pricing for Astra is $8 per million input tokens and $40 per million output tokens; check current pricing before budgeting an agent workflow.</li>
+          <li>Joint video and audio analysis paired with automatic editing remains an unverified end-to-end capability, even though separate production tools offer parts of that workflow.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>💭 Opinions worth testing</h2>
+        <ul>
+          <li><span class="label">Opinion:</span> A model preferred in hands-on work can be more useful for a particular task than a model with a slightly better benchmark score.</li>
+          <li><span class="label">Opinion:</span> Creative work may reveal model improvements more clearly than routine summaries or email.</li>
+          <li><span class="label">Opinion:</span> The strongest model for visual design may differ from the preferred model for other creative work.</li>
+          <li><span class="label">Opinion:</span> A striking game demo is less valuable than a game people want to return to.</li>
+          <li><span class="label">Opinion:</span> Automated play can measure whether a game is beatable, but it cannot establish whether the game is fun.</li>
+        </ul>
+        <p class="reflection"><strong>Reflection:</strong> Compare models on representative creative tasks. Measure repeat use. Pair automated playtests with player feedback.</p>
+      </section>
+
+      <section class="card">
+        <h2>🚀 Build something ambitious</h2>
+        <div class="opportunity">
+          <h3>A continuously improving game studio</h3>
+          <p>Give a small team a system that turns player feedback into tested game updates. Connect a coding agent, game build pipeline, simulated players, analytics and a release channel: the system proposes changes, implements them, runs gameplay and regression tests, and ships updates that meet predefined thresholds.</p>
+          <p>Let it operate within a defined product and spending budget, and ask people for playtesting or decisions outside that authority. Track completion, retention and defect rates across releases to guide the next cycle.</p>
+          <p><strong>First milestone:</strong> Complete one cycle from a player-reported issue through an instrumented build and a tested release.</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>⚡ Fast builds to try</h2>
+        <ul>
+          <li><strong>Model design comparison:</strong> Give two available models the same landing-page brief and compare their rendered layouts for a useful visual shortlist.</li>
+          <li><strong>Agent effort ledger:</strong> Record sessions, elapsed time and token costs for a coding task to reveal the real effort behind a finished result.</li>
+          <li><strong>Animation timing check:</strong> Place a short narration beside a simple animation and mark mismatched beats to produce an actionable editing list.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>🧠 The author's perspective</h2>
+        <p>The author believes that software development and company operations are becoming increasingly autonomous. The reported persistent coding mode and extended test-and-revise work align with the view that a capable runtime can coordinate implementation and testing over longer tasks. The account of parallel agent work and automated playtesting also fits the author’s vision of orchestrated agents using outcome data to improve their work, while asking people for real-world feedback when needed.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div>None of this content is sponsored.</div>
+      <a href="https://github.com/coodeex/know-today" aria-label="Project on GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.14.68-3.8-1.33-3.8-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.62 1.22 3.26.93.1-.72.39-1.22.7-1.5-2.5-.29-5.14-1.25-5.14-5.57 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.44.11-2.99 0 0 .95-.3 3.1 1.16a10.8 10.8 0 0 1 5.64 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.55.23 2.7.11 2.99.72.79 1.16 1.8 1.16 3.03 0 4.33-2.64 5.28-5.16 5.56.4.35.76 1.04.76 2.1v3.12c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/></svg>
+      </a>
+    </footer>
+  </div>
+</body>
+</html>
