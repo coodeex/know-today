@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily technology briefing — December 22, 2026</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #16202a;
+      --muted: #556372;
+      --border: #d9e1ea;
+      --ok: #0f766e;
+      --warn: #b45309;
+      --bad: #b42318;
+      --accent: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    main, footer { max-width: 800px; margin: 0 auto; }
+    .card {
+      margin-bottom: 14px;
+      padding: 18px 50px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .card > * { max-width: 700px; }
+    h1, h2, h3 { margin: 0 0 10px; line-height: 1.3; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 18px; }
+    h3 { font-size: 15px; }
+    p { margin: 8px 0; }
+    ul { margin: 8px 0 8px 22px; padding: 0; }
+    li { margin: 4px 0; }
+    a { color: var(--accent); text-underline-offset: 2px; }
+    time, .muted { color: var(--muted); }
+    time { font-size: 13px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag {
+      padding: 3px 10px;
+      border: 1px solid #cbdaf4;
+      border-radius: 999px;
+      background: #edf3ff;
+      color: #183c7a;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .reflection { border-top: 1px solid var(--border); padding-top: 10px; }
+    .caveat { border-left: 3px solid var(--warn); padding-left: 12px; }
+    footer { padding: 4px 0 12px; color: var(--muted); font-size: 12px; text-align: center; }
+    footer p { margin: 4px 0; }
+    footer a { display: inline-block; color: var(--muted); line-height: 0; }
+    footer svg { width: 18px; height: 18px; fill: currentColor; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 8px; border: 1px solid var(--border); text-align: left; vertical-align: top; }
+    th { background: #f3f6fa; }
+    code { padding: 1px 4px; border: 1px solid var(--border); border-radius: 6px; background: #f3f6fa; }
+    pre { overflow: auto; padding: 12px; border-radius: 6px; background: #0b1020; color: #dbe7ff; }
+    pre code { padding: 0; border: 0; background: transparent; color: inherit; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+    @media (max-width: 600px) {
+      body { padding: 16px; }
+      .card { padding: 18px 20px; }
+    }
+  </style>
+</head>
+<body><nav data-know-today-archive style="max-width:800px;margin:16px auto 0;padding:0 24px;font:14px/1.4 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><a href="index.html" style="color:#1d4ed8;text-underline-offset:3px">← All briefings</a></nav>
+  <main>
+    <header class="card">
+      <h1>Know Today</h1>
+      <time datetime="2026-12-22">December 22, 2026</time>
+    </header>
+
+    <section class="card" aria-labelledby="topics">
+      <h2 id="topics" class="sr-only">Topics</h2>
+      <div class="tags">
+        <span class="tag">AI agents</span>
+        <span class="tag">Model releases</span>
+        <span class="tag">Developer tools</span>
+        <span class="tag">Agent orchestration</span>
+        <span class="tag">3D design</span>
+        <span class="tag">Performance testing</span>
+        <span class="tag">Interactive prototypes</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>👀 Keep an eye on</h2>
+      <ul>
+        <li>Anthropic’s <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Claude Opus 5.6 and Sonnet 5.6</a> have one-million-token API context windows, with Sonnet priced at half Opus’s input and output token rates.</li>
+        <li><a href="https://www.unite.ai/anthropic-launches-claude-3d-builds-beta-for-physical-object-design/">Claude 3D Builds</a> is reported to export printable models in beta, although physical performance still needs testing.</li>
+        <li><a href="https://www.anthropic.com/news/claude-design-anthropic-labs">Claude Design</a> supports interactive prototypes that can turn a product idea into something people can explore.</li>
+        <li>Anthropic’s experimental <a href="https://www.mindstudio.ai/blog/anthropic-rattle-verified-programming-language">Rattle language</a> combines systems programming with verification, but its research-preview status makes it unsuitable for production use.</li>
+        <li>One reported long-running game build exposed severe performance problems only after testing outside the agent’s initial environment.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>💭 Opinions worth testing</h2>
+      <ul>
+        <li><strong>Opinion:</strong> Model selection is more useful when it balances task quality, elapsed time, and total cost than when it follows a single leaderboard.</li>
+        <li><strong>Opinion:</strong> Reusable creative instructions can make a larger difference than switching to the newest model.</li>
+        <li><strong>Opinion:</strong> An independent model can be a valuable reviewer of another model’s code.</li>
+        <li><strong>Opinion:</strong> One persistent lead per project can make a group of background agents easier to manage.</li>
+        <li><strong>Opinion:</strong> Shared agent context works best as a map to project sources and skills, rather than a copy of every project.</li>
+        <li><strong>Opinion:</strong> Repeated agent mistakes are a useful signal that a reusable skill or instruction is missing.</li>
+        <li><strong>Opinion:</strong> A common queue for blocked decisions can reduce the overhead of monitoring many agent threads.</li>
+        <li><strong>Opinion:</strong> Agent reports should make actions, findings, missing access, and relevant test conditions visible.</li>
+      </ul>
+      <p class="reflection"><strong>Reflection:</strong> Compare models on representative work. Record quality, time, and cost. Map project sources and reusable skills. Collect blocked decisions in one queue.</p>
+    </section>
+
+    <section class="card">
+      <h2>🔮 Predictions to track</h2>
+      <ul>
+        <li><strong>Prediction:</strong> Another major model provider could surpass the latest release within roughly two weeks; the timing is speculative.</li>
+        <li><strong>Prediction:</strong> Other AI providers will introduce comparable delegated-session patterns.</li>
+        <li><strong>Prediction:</strong> Personalized, generated interactive experiences will become more common in the near future.</li>
+      </ul>
+      <p class="reflection"><strong>Reflection:</strong> Track release dates and independent task results. Watch for delegated-session features. Test demand for personalized experiences.</p>
+    </section>
+
+    <section class="card">
+      <h2>🚀 Build something ambitious</h2>
+      <h3>An autonomous product-development operating system</h3>
+      <p><strong>Outcome:</strong> Give a small company the capacity to discover, ship, and improve software continuously.</p>
+      <p><strong>Workflow:</strong> A persistent product lead turns customer feedback and usage data into plans; specialist agents research, implement, test, review, deploy, and measure changes. A shared project map and reusable skills carry lessons between cycles, while results feed the next product decisions.</p>
+      <p><strong>Capabilities and authority:</strong> Connect coding models, repositories, test environments, deployment tools, analytics, and customer communications. Let agents act within documented product and spending limits; evaluate changes against acceptance criteria and real-device performance, and escalate legal questions, exceptional spending, or missing access.</p>
+      <p><strong>First meaningful milestone:</strong> Complete a full customer-feedback-to-deployment cycle, measure its effect in production, and retain the outcome as context for the next cycle.</p>
+    </section>
+
+    <section class="card">
+      <h2>⚡ Fast builds to try</h2>
+      <ul>
+        <li><strong>Printable desk hook:</strong> Describe its dimensions in Claude 3D Builds and export a model for a physical fit check.</li>
+        <li><strong>Interactive product concept:</strong> Give Claude Design a short product brief and create a clickable experience to share with a potential user.</li>
+        <li><strong>Editing instruction sheet:</strong> Give a coding agent your preferred layout, fonts, and audio rules to produce a reusable brief for the next edit.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>⚠️ Caveats</h2>
+      <p class="caveat">Individual model comparisons, multi-agent productivity claims, and long-running build outcomes are anecdotal. Vendor demonstrations do not establish general reliability; test generated geometry, simulations, and software on representative hardware.</p>
+    </section>
+
+    <section class="card">
+      <h2>🧠 The author's perspective</h2>
+      <p>The author believes that software development and company operations are becoming increasingly autonomous, with people giving agents a capable runtime, durable instructions, integrations, data, and appropriate authority. Today’s examples of persistent project leads, shared skills, delegated work, and centralized requests align with that view of a person coordinating a multi-agent company. The reported use of agents for implementation, performance work, and review also fits the idea of harnesses that connect planning, building, testing, and deployment into ongoing loops. Reusable instructions and recorded outcomes support the author’s emphasis on accumulating practical knowledge as agents take on broader work.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>None of this content is sponsored.</p>
+    <a href="https://github.com/coodeex/know-today" aria-label="Know Today on GitHub">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.17c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 1.71 2.63 1.22 3.27.93.1-.72.39-1.22.7-1.5-2.5-.29-5.13-1.25-5.13-5.55 0-1.23.44-2.23 1.15-3.02-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.7.11 2.98.72.79 1.15 1.79 1.15 3.02 0 4.31-2.63 5.26-5.14 5.54.4.35.75 1.03.75 2.08v3.17c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+    </a>
+  </footer>
+</body>
+</html>
