@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Know Today — December 23, 2026</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #16202a;
+      --muted: #556372;
+      --border: #d9e1ea;
+      --ok: #0f766e;
+      --warn: #b45309;
+      --bad: #b42318;
+      --accent: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .container { max-width: 800px; margin: 0 auto; }
+    .card {
+      margin-bottom: 14px;
+      padding: 18px 50px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    h1, h2, h3 { margin: 0 0 10px; line-height: 1.3; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 18px; }
+    h3 { font-size: 15px; }
+    p { margin: 8px 0; }
+    ul, ol { margin: 8px 0 8px 22px; padding: 0; }
+    li { margin: 4px 0; }
+    h1, h2, h3, p, ul, ol, table, pre, blockquote { max-width: 700px; }
+    a { color: var(--accent); }
+    header time { display: block; color: var(--muted); font-size: 13px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag {
+      padding: 2px 10px;
+      border: 1px solid #c7d7f2;
+      border-radius: 999px;
+      background: #edf3ff;
+      color: #1e40af;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .caveat { border-left: 3px solid var(--warn); }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 8px; text-align: left; vertical-align: top; border: 1px solid var(--border); }
+    th { background: #f3f6fa; }
+    code { padding: 1px 4px; border: 1px solid var(--border); border-radius: 6px; background: #f3f6fa; }
+    pre { overflow: auto; padding: 12px; border-radius: 6px; background: #0b1020; color: #dbe7ff; }
+    pre code { padding: 0; border: 0; background: transparent; color: inherit; }
+    footer { padding: 4px 0 12px; color: var(--muted); font-size: 12px; text-align: center; }
+    footer p { margin: 4px auto; }
+    .github { display: inline-flex; margin-top: 3px; color: var(--muted); }
+    .github svg { width: 18px; height: 18px; fill: currentColor; }
+    @media (max-width: 600px) {
+      body { padding: 16px; }
+      .card { padding: 18px 20px; }
+    }
+  </style>
+</head>
+<body><nav data-know-today-archive style="max-width:800px;margin:16px auto 0;padding:0 24px;font:14px/1.4 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><a href="index.html" style="color:#1d4ed8;text-underline-offset:3px">← All briefings</a></nav>
+  <div class="container">
+    <header class="card">
+      <h1>Know Today</h1>
+      <time datetime="2026-12-23">December 23, 2026</time>
+    </header>
+
+    <main>
+      <section class="card" aria-label="Topics">
+        <div class="tags">
+          <span class="tag">Soft robotics</span>
+          <span class="tag">Robot grippers</span>
+          <span class="tag">3D printing</span>
+          <span class="tag">Robot simulation</span>
+          <span class="tag">Open-source tools</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>👀 Keep an eye on</h2>
+        <ul>
+          <li><a href="https://arxiv.org/pdf/2303.09861">SpiRobs</a> use cable-driven spiral arms to wrap around objects, offering a different approach to lightweight gripping.</li>
+          <li>In a reported test, a 38.4-gram SpiRobs prototype held a 10-kilogram load, roughly 260 times its own weight.</li>
+          <li><a href="https://github.com/ZhanchiWang/Open-Spiral-Robots">OpenSpiRobs</a> connects gripper design, MuJoCo simulation, and STL export in an open-source toolkit.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>🚀 Build something ambitious</h2>
+        <h3>A gripper design-to-deployment system</h3>
+        <p>Help manufacturers handle awkward or delicate objects without designing every gripper from scratch. A customer could submit object geometry and handling requirements; an AI-assisted system could propose spiral designs, generate and simulate candidates, prepare fabrication files, and use physical test results to improve later designs.</p>
+        <p>Connect OpenSpiRobs, MuJoCo, CAD, fabrication services, and a test-data store. Give the system authority to generate and rank designs against specified load and contact criteria; escalate failed tests, ambiguous requirements, and deployment decisions to a qualified operator. A first meaningful milestone is a printed gripper that repeatedly handles a representative object under measured conditions, with simulation and physical results recorded together.</p>
+      </section>
+
+      <section class="card">
+        <h2>⚡ Fast builds to try</h2>
+        <ul>
+          <li><strong>Make a load-ratio calculator:</strong> Ask an AI assistant to build a small spreadsheet from the 38.4-gram and 10-kilogram figures; get a reusable comparison of gripper mass and test load.</li>
+          <li><strong>Make a soft-robotics glossary:</strong> Give an AI assistant the linked paper and ask it to explain the spiral geometry, cable actuation, and reported test in plain language; get a compact reading guide for the research.</li>
+        </ul>
+      </section>
+
+      <section class="card caveat">
+        <h2>⚠️ Caveats</h2>
+        <p>SpiRobs is research-stage technology. The reported load is a demonstration, not a general rating: object shape, grip stability, materials, and test conditions matter. The source material does not establish when the design or toolkit was released.</p>
+      </section>
+
+      <section class="card">
+        <h2>🧠 The author's perspective</h2>
+        <p>The author believes that software and company operations are becoming increasingly autonomous when agents have useful tools, durable instructions, data, and appropriate authority. Today’s open gripper-design toolkit aligns with that view by making design, simulation, and fabrication outputs available as connected steps in a larger workflow. The possibility of recording physical test results alongside simulated designs also fits the author’s emphasis on learning from outcomes and turning real-world experience into reusable decision data.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>None of this content is sponsored.</p>
+      <a class="github" href="https://github.com/coodeex/know-today" aria-label="Project repository on GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.14.68-3.8-1.33-3.8-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.71 2.62 1.22 3.26.93.1-.72.39-1.22.7-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.15a10.8 10.8 0 0 1 5.65 0c2.15-1.46 3.1-1.15 3.1-1.15.61 1.55.23 2.7.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.64 5.27-5.15 5.55.4.35.76 1.03.76 2.08v3.11c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg>
+      </a>
+    </footer>
+  </div>
+</body>
+</html>
