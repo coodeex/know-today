@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Know Today — December 25, 2026</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #16202a;
+      --muted: #556372;
+      --border: #d9e1ea;
+      --ok: #0f766e;
+      --warn: #b45309;
+      --bad: #b42318;
+      --accent: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .page { max-width: 800px; margin: 0 auto; }
+    header, section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 50px;
+      margin-bottom: 14px;
+    }
+    header { border-top: 3px solid var(--accent); }
+    h1, h2, h3 { margin: 0 0 10px; line-height: 1.3; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 18px; }
+    h3 { font-size: 15px; }
+    time, .muted, footer { color: var(--muted); }
+    time { font-size: 13px; }
+    p { margin: 8px 0; }
+    ul { margin: 8px 0 8px 22px; padding: 0; }
+    li { margin: 4px 0; }
+    header > *, section h2, section h3, section p, section ul, section table, section pre, section blockquote { max-width: 700px; }
+    a { color: var(--accent); text-underline-offset: 2px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border: 1px solid #cbdaf5;
+      border-radius: 999px;
+      background: #edf3ff;
+      color: #173d91;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .label { color: var(--accent); font-weight: 700; }
+    .reflection { border-top: 1px solid var(--border); padding-top: 10px; }
+    .reflection strong { color: var(--ok); }
+    .caution { border-left: 3px solid var(--warn); padding-left: 12px; }
+    .risk { color: var(--bad); font-weight: 600; }
+    .opportunity + .opportunity { border-top: 1px solid var(--border); padding-top: 14px; margin-top: 14px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid var(--border); padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #f3f6fa; }
+    code { background: #f3f6fa; border: 1px solid var(--border); border-radius: 6px; padding: 1px 4px; }
+    pre { overflow: auto; background: #0b1020; color: #dbe7ff; padding: 12px; border-radius: 6px; }
+    pre code { background: transparent; border: 0; padding: 0; }
+    footer { padding: 4px 0 12px; text-align: center; font-size: 12px; }
+    footer a { display: inline-block; margin-top: 6px; color: var(--muted); line-height: 0; }
+    footer svg { width: 18px; height: 18px; fill: currentColor; }
+    @media (max-width: 600px) {
+      body { padding: 16px; }
+      header, section { padding: 18px 20px; }
+    }
+  </style>
+</head>
+<body><nav data-know-today-archive style="max-width:800px;margin:16px auto 0;padding:0 24px;font:14px/1.4 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><a href="index.html" style="color:#1d4ed8;text-underline-offset:3px">← All briefings</a></nav>
+  <div class="page">
+    <header>
+      <h1>Know Today</h1>
+      <time datetime="2026-12-25">December 25, 2026</time>
+    </header>
+
+    <section aria-label="Topics">
+      <div class="tags">
+        <span class="tag">Coding agents</span>
+        <span class="tag">Agent orchestration</span>
+        <span class="tag">Developer environments</span>
+        <span class="tag">Agent evaluations</span>
+        <span class="tag">Code review</span>
+        <span class="tag">Compute capacity</span>
+        <span class="tag">Claude Code</span>
+      </div>
+    </section>
+
+    <main>
+      <section>
+        <h2>👀 Keep an eye on</h2>
+        <ul>
+          <li><a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion">Anthropic’s holiday promotion</a> counts eligible Claude usage at half rate through January 3, effectively doubling capacity for qualifying paid plans, including Claude Code.</li>
+          <li>Coordinator and worker agents can split coding issues across machines, with independent environments needed to implement and verify changes in parallel.</li>
+          <li>Recurring agent failures can become repeatable evaluations of instructions, tools and context, turning execution history into a practical improvement loop; <a href="https://www.anthropic.com/research/demystifying-evals-for-ai-agents">Anthropic’s agent evaluation guide</a> describes the broader discipline.</li>
+          <li>Parallel verification consumes CPU, memory and test infrastructure alongside model capacity, making environment throughput a planning constraint.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>💭 Opinions worth testing</h2>
+        <ul>
+          <li><span class="label">Opinion:</span> Agent interfaces should surface work needing attention before presenting a flat list of threads.</li>
+          <li><span class="label">Opinion:</span> Agents need environments where they can run and verify their own changes to produce useful pull requests.</li>
+          <li><span class="label">Opinion:</span> Reviews by different models may catch complementary problems; the reported benefit is anecdotal.</li>
+          <li><span class="label">Opinion:</span> Persistent goal loops are often unnecessary for well-scoped work and can waste effort checking completed tasks.</li>
+          <li><span class="label">Opinion:</span> Explicit numerical targets can encourage broader exploration, even when the target is missed.</li>
+          <li><span class="label">Opinion:</span> Available local or fleet compute can be preferable to cloud instances for some parallel development work.</li>
+          <li><span class="label">Opinion:</span> Lower reasoning settings may be sufficient for routine tasks if historical evaluations show no unacceptable quality loss.</li>
+        </ul>
+        <p class="reflection"><strong>Reflection:</strong> Sort agent threads by attention state. Benchmark review models on historical changes. Compare execution costs across available machines. Evaluate reasoning settings against past tasks.</p>
+      </section>
+
+      <section>
+        <h2>🔮 Predictions to track</h2>
+        <ul>
+          <li><span class="label">Prediction:</span> CPU and memory will increasingly constrain parallel coding agents as concurrent test runs and development instances multiply.</li>
+        </ul>
+        <p class="reflection"><strong>Reflection:</strong> Measure resource use per concurrent task. Track verification queue time as agent concurrency rises.</p>
+      </section>
+
+      <section>
+        <h2>🚀 Build something ambitious</h2>
+        <div class="opportunity">
+          <h3>A software delivery operating system</h3>
+          <p><strong>Outcome:</strong> Turn a prioritized engineering backlog into verified changes with less coordination overhead.</p>
+          <p><strong>Workflow:</strong> A coordinator decomposes issues and assigns workers to separate machines; coding agents implement changes, run tests, request bounded cross-model review and prepare pull requests. Give workers authority over assigned branches and test environments, while escalating conflicting changes, failed checks and decisions outside their remit.</p>
+          <p><strong>Compounding loop:</strong> Capture outcomes and recurring failures as evaluations for the next version of the harness. The first milestone is a tracked batch of independent issues completed through implementation, verification and pull-request preparation, with time, cost and failure data recorded.</p>
+        </div>
+        <div class="opportunity">
+          <h3>An agent reliability platform</h3>
+          <p><strong>Outcome:</strong> Help teams improve agent performance using their own operating history.</p>
+          <p><strong>Workflow:</strong> Ingest traces, cluster repeated failures, construct replay cases with the relevant tools and instructions, compare configurations and route regressions to an owner. Connect tracing, evaluation runners and coding agents; restrict sensitive history by role and escalate cases that cannot be reproduced or meet the defined quality bar.</p>
+          <p><strong>Compounding loop:</strong> Each resolved failure expands a reusable evaluation set. The first milestone is a dashboard that reproduces several observed failures and compares two agent configurations on those cases.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>⚡ Fast builds to try</h2>
+        <ul>
+          <li><strong>Thread attention board:</strong> Ask an AI assistant to turn a list of agent sessions into working, input-needed and completed states; get a prioritized view of what needs attention now.</li>
+          <li><strong>Optimization brief:</strong> Give a coding agent a measurable network-traffic reduction target and a way to measure it; get a ranked list of changes and their measured effects.</li>
+          <li><strong>Review-round cap:</strong> Add a maximum iteration count to a local agent review script; get a clear stop point when reviewers keep exchanging comments.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>⚠️ Caveats</h2>
+        <p class="caution">The reported gains from cross-model review, reasoning settings and parallel work are practitioner observations, not controlled comparisons. <span class="risk">Capacity and quality results need measurement in your own environment.</span> Anthropic’s offer has account eligibility and product exclusions; check its terms before budgeting around it.</p>
+      </section>
+
+      <section>
+        <h2>🧠 The author's perspective</h2>
+        <p>The author believes that software development and company operations are becoming increasingly autonomous, and interprets the day’s signals as consistent with that direction. Coordinators assigning work across machines align with the idea of a runtime that organizes groups of agents, while independent verification and bounded review fit a harness that carries work through implementation and testing. Turning recurring failures into evaluations also supports the author’s emphasis on retaining real-world learnings and improving decisions from outcomes.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div>None of this content is sponsored.</div>
+      <a href="https://github.com/coodeex/know-today" aria-label="Project on GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-1.9c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 .1.73 1.93 3.3 1.37.1-.73.39-1.23.7-1.51-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.24 1.16-3.03-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.16A10.7 10.7 0 0 1 12 6.8c.96 0 1.92.13 2.82.38 2.14-1.46 3.08-1.16 3.08-1.16.62 1.55.24 2.7.12 2.98.72.79 1.15 1.8 1.15 3.03 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v2.47c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/></svg>
+      </a>
+    </footer>
+  </div>
+</body>
+</html>
